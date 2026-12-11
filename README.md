@@ -238,7 +238,6 @@ Need help?
 ## 🌐 Links
 
 - **Repository**: [github.com/ZiJian226/StarMy](https://github.com/ZiJian226/StarMy)
-- **Live Demo**: [ZiJian226.github.io/StarMy](https://ZiJian226.github.io/StarMy)
 - **Deployment Guide**: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)
 - **Optimization Guide**: [OPTIMIZATION_GUIDE.md](OPTIMIZATION_GUIDE.md)
 

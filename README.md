@@ -1,3 +1,7 @@
+> **⚠️ Project Status: Deprecated & Archived**  
+> This project has been discontinued and is no longer maintained. The architecture and free-tier cloud setup developed here have been migrated to its active successor: **[ViazBastion](https://github.com/ZiJian226/ViazBastion)**.
+
+
 # 🌟 StarMy
 
 **Malaysia's Premier VTuber & Artist Community Platform**
